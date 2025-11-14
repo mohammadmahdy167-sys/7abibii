@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Hart</title>
+    <style>
+        body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #f8c7d6 0%, #fff7f9 100%);
+      font-family: sans-serif;
+    }
+     .heart {
+      position: relative;
+      width: 120px;
+      height: 120px;
+      transform: rotate(-45deg);
+      background: linear-gradient(180deg, #ff6b81 0%, #e8436f 100%);
+      border-radius: 20px 20px 0 0;
+      box-shadow: 0 8px 24px rgba(232, 67, 111, 0.25);
+      transition: transform 0.2s ease;
+      cursor: pointer;
+    }
+    .heart::before,
+    .heart::after {
+      content: "";
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      background: linear-gradient(180deg, #ff6b81 0%, #e8436f 100%);
+      border-radius: 50%;
+      top: -60px;
+      left: 0;
+      box-shadow: 0 8px 24px rgba(232, 67, 111, 0.15);
+    }
+
+    .heart::after {
+      left: 60px;
+      top: 0;
+    }
+    .heart:hover {
+      transform: rotate(-45deg) scale(1.08);
+    }
+     .pulse {
+      animation: beat 1s infinite alternate;
+      transform-origin: center center;
+    }
+
+    @keyframes beat {
+      from { transform: rotate(-45deg) scale(1); }
+      to   { transform: rotate(-45deg) scale(1.06); }
+    }
+ .label {
+      display: block;
+      text-align: center;
+      margin-top: 18px;
+      font-size: 16px;
+      color: #7a2b3a;
+    }
+    </style>
+</head>
+<body>
+    <h1>Hala I love You 7bibi I miss you</h1><br>
+    <br>
+    <br>
+    <div style="text-align:center;"><br>
+    <div class="heart pulse" title="Hart"></div>
+    <span class="label">Hala</span>
+  </div>
+     
+</body>
+</html>
